@@ -1,0 +1,30 @@
+{
+  "placements": [
+    {
+      "service_id": 0,
+      "node": 0
+    },
+    {
+      "service_id": 1,
+      "node": 1
+    },
+    {
+      "service_id": 2,
+      "node": 2
+    }
+  ],
+  "migrations": [
+    {
+      "service_id": 0,
+      "target_node": 2
+    },
+    {
+      "service_id": 1,
+      "target_node": 0
+    },
+    {
+      "service_id": 2,
+      "target_node": 1
+    }
+  ]
+}

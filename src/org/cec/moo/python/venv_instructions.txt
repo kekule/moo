@@ -1,0 +1,10 @@
+# Create and activate a virtual environment
+python -m venv .venv
+# Linux/Mac
+source .venv/bin/activate
+# Windows
+# .venv\Scripts\activate
+
+pip install pymoo numpy
+# Test
+python optimizer.py --state example_state.json --out mapping.json --gens 5 --pop 30

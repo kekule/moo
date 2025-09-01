@@ -1,0 +1,245 @@
+{
+  "placements": [
+    {
+      "service_id": 0,
+      "node": 0
+    },
+    {
+      "service_id": 1,
+      "node": 3
+    },
+    {
+      "service_id": 2,
+      "node": 5
+    },
+    {
+      "service_id": 3,
+      "node": 7
+    },
+    {
+      "service_id": 4,
+      "node": 10
+    },
+    {
+      "service_id": 5,
+      "node": 11
+    },
+    {
+      "service_id": 6,
+      "node": 3
+    },
+    {
+      "service_id": 7,
+      "node": 5
+    },
+    {
+      "service_id": 8,
+      "node": 10
+    },
+    {
+      "service_id": 9,
+      "node": 3
+    },
+    {
+      "service_id": 10,
+      "node": 10
+    },
+    {
+      "service_id": 11,
+      "node": 11
+    },
+    {
+      "service_id": 12,
+      "node": 3
+    },
+    {
+      "service_id": 13,
+      "node": 10
+    },
+    {
+      "service_id": 14,
+      "node": 11
+    },
+    {
+      "service_id": 15,
+      "node": 0
+    },
+    {
+      "service_id": 16,
+      "node": 7
+    },
+    {
+      "service_id": 17,
+      "node": 0
+    },
+    {
+      "service_id": 18,
+      "node": 3
+    },
+    {
+      "service_id": 19,
+      "node": 5
+    },
+    {
+      "service_id": 20,
+      "node": 7
+    },
+    {
+      "service_id": 21,
+      "node": 10
+    },
+    {
+      "service_id": 22,
+      "node": 11
+    },
+    {
+      "service_id": 23,
+      "node": 3
+    },
+    {
+      "service_id": 24,
+      "node": 3
+    },
+    {
+      "service_id": 25,
+      "node": 0
+    },
+    {
+      "service_id": 26,
+      "node": 5
+    },
+    {
+      "service_id": 27,
+      "node": 7
+    },
+    {
+      "service_id": 28,
+      "node": 10
+    },
+    {
+      "service_id": 29,
+      "node": 11
+    },
+    {
+      "service_id": 30,
+      "node": 3
+    },
+    {
+      "service_id": 31,
+      "node": 7
+    },
+    {
+      "service_id": 32,
+      "node": 10
+    },
+    {
+      "service_id": 33,
+      "node": 5
+    },
+    {
+      "service_id": 34,
+      "node": 10
+    },
+    {
+      "service_id": 35,
+      "node": 11
+    },
+    {
+      "service_id": 36,
+      "node": 11
+    },
+    {
+      "service_id": 37,
+      "node": 0
+    },
+    {
+      "service_id": 38,
+      "node": 3
+    },
+    {
+      "service_id": 39,
+      "node": 7
+    },
+    {
+      "service_id": 40,
+      "node": 11
+    },
+    {
+      "service_id": 41,
+      "node": 0
+    },
+    {
+      "service_id": 42,
+      "node": 3
+    },
+    {
+      "service_id": 43,
+      "node": 5
+    },
+    {
+      "service_id": 44,
+      "node": 10
+    },
+    {
+      "service_id": 45,
+      "node": 0
+    },
+    {
+      "service_id": 46,
+      "node": 4
+    },
+    {
+      "service_id": 47,
+      "node": 7
+    },
+    {
+      "service_id": 48,
+      "node": 9
+    },
+    {
+      "service_id": 49,
+      "node": 11
+    },
+    {
+      "service_id": 50,
+      "node": 0
+    },
+    {
+      "service_id": 51,
+      "node": 7
+    },
+    {
+      "service_id": 52,
+      "node": 4
+    },
+    {
+      "service_id": 53,
+      "node": 7
+    },
+    {
+      "service_id": 54,
+      "node": 11
+    },
+    {
+      "service_id": 55,
+      "node": 0
+    },
+    {
+      "service_id": 56,
+      "node": 3
+    },
+    {
+      "service_id": 57,
+      "node": 5
+    },
+    {
+      "service_id": 58,
+      "node": 10
+    },
+    {
+      "service_id": 59,
+      "node": 4
+    }
+  ],
+  "migrations": []
+}
